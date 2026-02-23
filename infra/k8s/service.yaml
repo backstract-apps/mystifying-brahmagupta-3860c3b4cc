@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mystifying-brahmagupta-3860c3b4cc-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: mystifying-brahmagupta-3860c3b4cc
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
